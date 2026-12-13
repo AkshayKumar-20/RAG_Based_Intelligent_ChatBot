@@ -1,0 +1,43 @@
+# ==========================================================
+# CampusAI Server .gitignore (FastAPI Backend)
+# ==========================================================
+
+# Secrets and Local Environment
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+
+# Python Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Test & Coverage Caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local Data, Vector Cache, and Uploaded Files
+data/
+uploads/
+chroma_db/
+scratch/
+*.json.bak
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/

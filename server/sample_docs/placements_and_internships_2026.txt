@@ -1,0 +1,33 @@
+================================================================================
+CAMPUSAI INSTITUTE OF TECHNOLOGY & SCIENCE
+CAREER DEVELOPMENT & PLACEMENT CELL (CDPC) GUIDELINES (2026-2027)
+================================================================================
+
+1. PLACEMENT ELIGIBILITY CRITERIA
+- Minimum Academic Benchmark: To register for campus placement drives, students must maintain a minimum cumulative CGPA of 6.50 (or 65% aggregate) with no active standing backlogs at the time of drive.
+- Several Tier-1 Product Companies require a higher CGPA threshold of 7.50+ or 8.00+ with 70%+ in 10th and 12th standards.
+- Attendance Requirement in Training: Minimum 85% attendance in mandatory pre-placement training modules (Data Structures, Algorithms, System Design, Aptitude, Soft Skills, Mock Interviews).
+
+2. "ONE STUDENT - ONE JOB" PLACEMENT POLICY
+- CampusAI enforces a structured placement policy to maximize career opportunities for all students:
+  * Category 1 (Core / Regular Offer): CTC between INR 4.0 LPA and 8.0 LPA. Once a student receives an offer in this bracket, they are eligible to apply only for "Dream" or "Super Dream" categories.
+  * Category 2 (Dream Offer): CTC between INR 8.0 LPA and 15.0 LPA.
+  * Category 3 (Super Dream Offer): CTC above INR 15.0 LPA. Any eligible student can compete for Super Dream company drives regardless of existing offers.
+  * Maximum Offers: A student can hold at most two offers (One Regular/Dream + One Super Dream).
+
+3. SUMMER INTERNSHIP POLICY (3RD YEAR STUDENTS)
+- Duration: Mandatory 8 to 12 weeks during summer vacation between 6th and 7th semester.
+- Dual Credit Option: Internships at verified corporate organizations or research institutes carry 3 academic credits upon presentation to the departmental review committee.
+- Full-Semester Internship (8th Semester): Students with a pre-placement offer (PPO) or high-stipend internship (> INR 30,000/month) may opt for full-time corporate project internship in lieu of campus elective courses.
+
+4. TOP RECRUITERS & HISTORICAL PLACEMENT HIGHLIGHTS
+- Prominent Campus Recruiters: Google, Microsoft, Amazon, Oracle, Cisco, Qualcomm, TCS Digital, Infosys, Wipro, Cognizant, Deloitte, L&T Technology Services, Texas Instruments.
+- Highest Package Offered (Previous Season): INR 44.5 LPA (Offered by Amazon AWS).
+- Average Package for CSE / IT Branches: INR 9.8 LPA.
+- Overall Institutional Placement Rate: 94.2% across eligible students.
+
+5. PLACEMENT CELL CONTACT & OFFICE LOCATION
+- Placement Director: Dr. Suresh K. Sharma (Room B-204, Tech Park Block)
+- Training & Placement Officer (TPO): Ms. Aruna Rao
+- Email: placements@campusai.edu / tpo@campusai.edu
+- Office Hours: Monday to Friday, 9:30 AM to 6:00 PM

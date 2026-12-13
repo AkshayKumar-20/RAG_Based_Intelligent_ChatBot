@@ -1,0 +1,51 @@
+================================================================================
+CAMPUSAI INSTITUTE OF TECHNOLOGY & SCIENCE
+EXAMINATION GUIDELINES, ATTENDANCE & GRADING REGULATIONS (2026-2027)
+================================================================================
+
+1. ATTENDANCE REQUIREMENTS & CONDONATION POLICY
+- Minimum Attendance Rule: A student must put in a minimum aggregate attendance of 75% in all registered subjects/labs across the semester to be eligible for End-Semester Examinations.
+- Medical Condonation: Students with attendance between 65% and 74.9% may apply for attendance condonation on genuine medical grounds (hospitalization certificate verified by college medical officer) by paying a condonation fee of INR 1,500 per semester, subject to Academic Council approval.
+- Detention Rule: Any student with attendance below 65% shall be detained and not permitted to write end-semester examinations. The student must repeat that entire semester in the subsequent academic year.
+
+2. EVALUATION SCHEME & MARKS DISTRIBUTION
+Each theory course is evaluated on a 100-mark scale comprising:
+- Continuous Internal Assessment (CIE): 40 Marks
+  * Mid-Term Examination 1: 15 Marks (Conducted at 8th week)
+  * Mid-Term Examination 2: 15 Marks (Conducted at 15th week)
+  * Quizzes, Surprise Tests, and Lab Assignments: 5 Marks
+  * Class Presentation and Mini-project / Active Participation: 5 Marks
+- Semester End Examination (SEE): 60 Marks
+  * 3-hour comprehensive written examination evaluated by external/internal examiners.
+  * Minimum passing marks in SEE is 35% (21 out of 60).
+  * Aggregate minimum passing marks (CIE + SEE) is 40% (40 out of 100).
+
+3. 10-POINT GRADING SYSTEM & SGPA / CGPA CALCULATION
+Letter Grade | Grade Points | Marks Range | Performance Classification
+O            | 10           | 90 - 100    | Outstanding
+A+           | 9            | 80 - 89     | Excellent
+A            | 8            | 70 - 79     | Very Good
+B+           | 7            | 60 - 69     | Good
+B            | 6            | 50 - 59     | Above Average
+C            | 5            | 40 - 49     | Pass
+F            | 0            | Below 40    | Fail (Must appear in supplementary exam)
+Ab           | 0            | Absent      | Absent (Must appear in supplementary exam)
+
+4. EXAMINATION SCHEDULE & KEY ACADEMIC DATES (2026-2027)
+- Odd Semester (Semesters 1, 3, 5, 7):
+  * Mid-Term 1 Exams: October 12 to October 17, 2026
+  * Mid-Term 2 Exams: November 30 to December 5, 2026
+  * Practical Lab Examinations: December 14 to December 19, 2026
+  * Semester End Theory Examinations: December 28, 2026 to January 12, 2027
+  * Announcement of Semester Results: February 5, 2027
+- Even Semester (Semesters 2, 4, 6, 8):
+  * Mid-Term 1 Exams: March 15 to March 20, 2027
+  * Mid-Term 2 Exams: May 3 to May 8, 2027
+  * Practical Lab Examinations: May 17 to May 22, 2027
+  * Semester End Theory Examinations: May 31 to June 15, 2027
+  * Announcement of Semester Results: July 10, 2027
+
+5. RE-EVALUATION & RE-COUNTING PROCEDURE
+Students dissatisfied with their evaluated theory answer scripts can apply for:
+- Photocopy of Answer Script: INR 500 per subject within 10 days of results declaration.
+- Re-evaluation / Challenge Valuation: INR 1,000 per subject. If the marks increase by 15% or more, 50% of the re-evaluation fee is refunded.
